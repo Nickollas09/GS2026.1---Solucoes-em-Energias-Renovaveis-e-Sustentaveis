@@ -1,7 +1,7 @@
 # Global Solution GS2026.1: Solucoes-em-Energias-Renovaveis-e-Sustentaveis
 
 ## Sobre o Projeto
-Este projeto é a solução oficial desenvolvida para a **Global Solution da disciplina de Ciência da Computação (Turmas 1CC)**. Trata-se de um sistema computacional capaz de coletar, interpretar e exibir dados simulados de telemetria de uma missão espacial de exploração. 
+Este projeto é a solução oficial desenvolvida para a **Global Solution da disciplina de Ciência da Computação**. Trata-se de um sistema computacional capaz de coletar, interpretar e exibir dados simulados de telemetria de uma missão espacial de exploração. 
 
 Focado em **energias renováveis e sustentabilidade**, o software atua como o cérebro eletrônico de uma nave espacial, gerenciando eficientemente a captação de energia solar fotovoltaica, controlando o consumo de energia armazenada nas baterias, gerenciando as flutuações de temperatura externa e aplicando algoritmos inteligentes para corte de cargas não essenciais em cenários críticos.
 
@@ -31,7 +31,7 @@ Focado em **energias renováveis e sustentabilidade**, o software atua como o c�
 ### Passo a Passo
 1. Clone este repositório para a sua máquina local:
    ```bash
-   git clone (link do repositorio)
+   git clone https://github.com/Nickollas09/GS2026.1---Solucoes-em-Energias-Renovaveis-e-Sustentaveis.git
 2. Navegue até a pasta do projeto:
    cd NOME_DO_REPOSITORIO
 
